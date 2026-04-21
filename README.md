@@ -1,1 +1,2 @@
-# SmartPath-Exam
+# SmartPath
+Smart App RFID and Bluetooth Integration
